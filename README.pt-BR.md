@@ -19,7 +19,7 @@ ETEC Vasco Antonio Venchiarutti • 1C2 Desenvolvimento de Sistemas
 │   ├── 01-command/
 │   ├── 02-command/
 │   └── 03-command/
-├── A-exercices/         # exercícios da parte A (cada um faz o seu)
+├── A-exercises/         # exercícios da parte A (cada um faz o seu)
 │   ├── gabriel/
 │   ├── kevin/
 │   └── felipe/
@@ -37,7 +37,7 @@ Aqui ficam comandos soltos e testes que o grupo faz **junto**, para entender com
 | `02-command` | Modo escuro: o botão liga e desliga uma classe no `<body>` | `classList.toggle`, `document.body` |
 | `03-command` | _(ainda vazio)_ | |
 
-### `A-exercices` – exercícios individuais
+### `A-exercises` – exercícios individuais
 
 Aqui ficam os exercícios da **parte A** do caderno. Cada pessoa resolve **os seus** dentro da própria pasta (`gabriel/`, `kevin/`, `felipe/`), assim dá para comparar as soluções depois.
 
@@ -55,7 +55,7 @@ A parte A roda **no console** (F12 → Console, ou `node arquivo.js`), sem pági
 
 Sugestão de nome para os arquivos: `a1.js`, `a2.js`, ... `a7.js`.
 
-> A **parte B** (B1 a B8, DOM e página) também está no PDF e pode ganhar a pasta `B-exercices` quando a gente chegar nela.
+> A **parte B** (B1 a B8, DOM e página) também está no PDF e pode ganhar a pasta `B-exercises` quando a gente chegar nela.
 
 ## Materiais de apoio
 
@@ -75,9 +75,9 @@ Os PDFs ficam na pasta `docs/`:
 
 ```bash
 git pull                                   # pega o que os outros mandaram
-git add A-exercices/seu-nome/a1.js         # adiciona o seu arquivo
+git add A-exercises/seu-nome/a1.js         # adiciona o seu arquivo
 git commit -m "A1 resolvido - seu-nome"    # descreve o que fez
 git push                                   # envia para o GitHub
 ```
 
-Mexa só na **sua** pasta dentro de `A-exercices`, para não dar conflito com o código dos outros.
+Mexa só na **sua** pasta dentro de `A-exercises`, para não dar conflito com o código dos outros.

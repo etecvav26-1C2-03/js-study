@@ -19,7 +19,7 @@ ETEC Vasco Antonio Venchiarutti, class 1C2, Systems Development.
 │   ├── 01-command/
 │   ├── 02-command/
 │   └── 03-command/
-├── A-exercices/         # part A exercises (each person does their own)
+├── A-exercises/         # part A exercises (each person does their own)
 │   ├── gabriel/
 │   ├── kevin/
 │   └── felipe/
@@ -37,7 +37,7 @@ Loose commands and tests the group does **together** to understand how JavaScrip
 | `02-command` | Dark mode: the button toggles a class on `<body>` | `classList.toggle`, `document.body` |
 | `03-command` | _(still empty)_ | |
 
-### `A-exercices`: individual exercises
+### `A-exercises`: individual exercises
 
 Exercises from **part A** of the workbook. Each person solves **their own** inside their folder (`gabriel/`, `kevin/`, `felipe/`), so the solutions can be compared later.
 
@@ -55,7 +55,7 @@ Part A runs **in the console** (F12, then Console, or `node file.js`), with no H
 
 Suggested file names: `a1.js`, `a2.js`, ... `a7.js`.
 
-> **Part B** (B1 to B8, DOM and page) is also in the PDF and can get a `B-exercices` folder when the group gets there.
+> **Part B** (B1 to B8, DOM and page) is also in the PDF and can get a `B-exercises` folder when the group gets there.
 
 ## Support material
 
@@ -75,9 +75,9 @@ The PDFs are in the `docs/` folder (both in Portuguese):
 
 ```bash
 git pull                                   # get what the others sent
-git add A-exercices/your-name/a1.js        # add your file
+git add A-exercises/your-name/a1.js        # add your file
 git commit -m "A1 solved - your-name"      # describe what you did
 git push                                   # send to GitHub
 ```
 
-Touch only **your** folder inside `A-exercices`, to avoid conflicts with the others' code.
+Touch only **your** folder inside `A-exercises`, to avoid conflicts with the others' code.
