@@ -1,81 +1,83 @@
-# js-study – Estudos de JavaScript
+# js-study: JavaScript Studies (Estudos de JavaScript)
 
-Repositório do grupo para estudar **JavaScript e DOM** juntos.
-ETEC Vasco Antonio Venchiarutti • 1C2 Desenvolvimento de Sistemas
+[Português](README.pt-BR.md)
 
-## Colaboradores
+Group repository for studying **JavaScript and the DOM** together.
+ETEC Vasco Antonio Venchiarutti, class 1C2, Systems Development.
 
-- Gabriel
-- Kevin
-- Felipe
+## Contributors
 
-## Estrutura do repositório
+- Gabriel Fernandes Barbarini
+- Kevin Will
+- Felipe Barbosa Santos
+
+## Repository structure
 
 ```
 .
-├── 1-learning/          # todo mundo junto aprendendo
+├── 1-learning/          # everyone learning together
 │   ├── 01-command/
 │   ├── 02-command/
 │   └── 03-command/
-├── A-exercices/         # exercícios da parte A (cada um faz o seu)
+├── A-exercices/         # part A exercises (each person does their own)
 │   ├── gabriel/
 │   ├── kevin/
 │   └── felipe/
-├── docs/                # PDFs de apoio
+├── docs/                # support PDFs
 └── README.md
 ```
 
-### `1-learning` – aprendendo juntos
+### `1-learning`: learning together
 
-Aqui ficam comandos soltos e testes que o grupo faz **junto**, para entender como o JavaScript funciona. Cada pasta é uma mini página com `index.html`, `style.css` e `script.js`. Para testar, é só abrir o `index.html` no navegador.
+Loose commands and tests the group does **together** to understand how JavaScript works. Each folder is a small page with `index.html`, `style.css` and `script.js`. To try one, open its `index.html` in a browser.
 
-| Pasta | O que tem | Comandos |
+| Folder | What is inside | Commands |
 |---|---|---|
-| `01-command` | Botão que troca o texto de um parágrafo ao ser clicado | `getElementById`, `addEventListener`, `textContent` |
-| `02-command` | Modo escuro: o botão liga e desliga uma classe no `<body>` | `classList.toggle`, `document.body` |
-| `03-command` | _(ainda vazio)_ | |
+| `01-command` | A button that changes the text of a paragraph when clicked | `getElementById`, `addEventListener`, `textContent` |
+| `02-command` | Dark mode: the button toggles a class on `<body>` | `classList.toggle`, `document.body` |
+| `03-command` | _(still empty)_ | |
 
-### `A-exercices` – exercícios individuais
+### `A-exercices`: individual exercises
 
-Aqui ficam os exercícios da **parte A** do caderno. Cada pessoa resolve **os seus** dentro da própria pasta (`gabriel/`, `kevin/`, `felipe/`), assim dá para comparar as soluções depois.
+Exercises from **part A** of the workbook. Each person solves **their own** inside their folder (`gabriel/`, `kevin/`, `felipe/`), so the solutions can be compared later.
 
-A parte A roda **no console** (F12 → Console, ou `node arquivo.js`), sem página HTML.
+Part A runs **in the console** (F12, then Console, or `node file.js`), with no HTML page.
 
-| Exercício | Tema |
+| Exercise | Topic |
 |---|---|
-| A1 | Console e variáveis |
-| A2 | Tipos e conversão |
-| A3 | Decisões com `if` |
-| A4 | Repetições com `for` |
-| A5 | Funções |
-| A6 | Listas (arrays) |
-| A7 | Objetos e lista de objetos |
+| A1 | Console and variables |
+| A2 | Types and conversion |
+| A3 | Decisions with `if` |
+| A4 | Loops with `for` |
+| A5 | Functions |
+| A6 | Lists (arrays) |
+| A7 | Objects and lists of objects |
 
-Sugestão de nome para os arquivos: `a1.js`, `a2.js`, ... `a7.js`.
+Suggested file names: `a1.js`, `a2.js`, ... `a7.js`.
 
-> A **parte B** (B1 a B8, DOM e página) também está no PDF e pode ganhar a pasta `B-exercices` quando a gente chegar nela.
+> **Part B** (B1 to B8, DOM and page) is also in the PDF and can get a `B-exercices` folder when the group gets there.
 
-## Materiais de apoio
+## Support material
 
-Os PDFs ficam na pasta `docs/`:
+The PDFs are in the `docs/` folder (both in Portuguese):
 
-- **Exercícios de JavaScript e DOM** – 15 exemplos resolvidos + 15 exercícios (partes A e B).
-- **Como funciona um site** – visão geral: front-end e back-end, request e response, HTML/CSS/JS, DOM, eventos, terminal e siglas. Bom para ler antes de começar.
+- **Exercícios de JavaScript e DOM**: 15 solved examples and 15 exercises (parts A and B).
+- **Como funciona um site**: an overview of front end and back end, request and response, HTML/CSS/JS, the DOM, events, the terminal and acronyms. Good to read before starting.
 
-## Como usar
+## How to use
 
-1. Leiam o exemplo resolvido do PDF e digitem (sem copiar e colar).
-2. Rodem e confiram se a saída é igual à do caderno.
-3. Façam o exercício na sua pasta.
-4. Só olhem as respostas depois de tentar.
+1. Read the solved example in the PDF and type it out (no copy and paste).
+2. Run it and check that the output matches the workbook.
+3. Do the exercise in your own folder.
+4. Look at the answers only after trying.
 
-## Como enviar o seu exercício
+## How to submit your exercise
 
 ```bash
-git pull                                   # pega o que os outros mandaram
-git add A-exercices/seu-nome/a1.js         # adiciona o seu arquivo
-git commit -m "A1 resolvido - seu-nome"    # descreve o que fez
-git push                                   # envia para o GitHub
+git pull                                   # get what the others sent
+git add A-exercices/your-name/a1.js        # add your file
+git commit -m "A1 solved - your-name"      # describe what you did
+git push                                   # send to GitHub
 ```
 
-Mexa só na **sua** pasta dentro de `A-exercices`, para não dar conflito com o código dos outros.
+Touch only **your** folder inside `A-exercices`, to avoid conflicts with the others' code.
